@@ -1,7 +1,7 @@
 ---
 name: latex-report
 description: Convert markdown or text content to a professionally formatted LaTeX PDF report. Use when the user wants to create a PDF report, convert markdown to PDF, or generate a formal document.
-argument-hint: [input-file.md] [optional: output-name]
+argument-hint: "[input-file.md] [optional: output-name]"
 allowed-tools: "Read, Write, Bash(*/tectonic:*), Bash(curl:*), Bash(tar:*), Bash(chmod:*), Bash(ls:*), Bash(file:*)"
 ---
 
