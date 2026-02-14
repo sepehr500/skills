@@ -19,6 +19,7 @@ pnpx skills add sepehr500/skills --list
 
 | Skill | Description |
 |-------|-------------|
+| [latex-report](skills/latex-report/) | Convert markdown or text content to a professionally formatted LaTeX PDF report |
 | [reclaim](skills/reclaim/) | Interact with Reclaim.ai calendar intelligence API to manage smart meetings, habits, tasks, and scheduling |
 
 ## License

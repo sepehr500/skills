@@ -1,0 +1,172 @@
+% Professional Report Template
+% Compatible with tectonic compiler
+\documentclass[11pt,a4paper]{article}
+
+% === PACKAGES ===
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}              % Better fonts
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}             % Professional tables
+\usepackage{longtable}            % Multi-page tables
+\usepackage{tabularx}             % Flexible column widths
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{listings}             % Code blocks
+\usepackage{fancyhdr}             % Headers/footers
+\usepackage{titlesec}             % Section formatting
+\usepackage{hyperref}             % Links
+\usepackage{enumitem}             % List customization
+\usepackage{fancyvrb}             % Verbatim environments
+
+% === COLORS ===
+\definecolor{primary}{RGB}{0,82,147}       % Main accent (blue)
+\definecolor{secondary}{RGB}{60,60,60}     % Dark gray for text
+\definecolor{success}{RGB}{40,167,69}      % Green
+\definecolor{warning}{RGB}{255,193,7}      % Yellow/amber
+\definecolor{danger}{RGB}{220,53,69}       % Red
+\definecolor{info}{RGB}{0,123,255}         % Light blue
+\definecolor{codebg}{RGB}{245,245,245}     % Code background
+\definecolor{codegray}{RGB}{128,128,128}   % Line numbers
+
+% === CODE LISTING STYLE ===
+\lstset{
+    backgroundcolor=\color{codebg},
+    basicstyle=\ttfamily\small,
+    breaklines=true,
+    breakatwhitespace=false,
+    captionpos=b,
+    frame=single,
+    framerule=0.5pt,
+    rulecolor=\color{codegray},
+    xleftmargin=0.5em,
+    xrightmargin=0.5em,
+    numbers=left,
+    numberstyle=\tiny\color{codegray},
+    numbersep=5pt,
+    showspaces=false,
+    showstringspaces=false,
+    showtabs=false,
+    tabsize=2,
+    keepspaces=true,
+}
+
+% === HEADER/FOOTER ===
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{codegray}{REPORT TITLE}}  % Change this
+\fancyhead[R]{\small\textcolor{codegray}{DATE}}          % Change this
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% === SECTION FORMATTING ===
+\titleformat{\section}{\Large\bfseries\color{primary}}{\thesection}{1em}{}
+\titleformat{\subsection}{\large\bfseries\color{primary!80}}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{primary!60}}{\thesubsubsection}{1em}{}
+
+% === HYPERLINKS ===
+\hypersetup{
+    colorlinks=true,
+    linkcolor=primary,
+    urlcolor=primary,
+    citecolor=primary,
+}
+
+% === DOCUMENT ===
+\begin{document}
+
+% --- TITLE PAGE ---
+\begin{titlepage}
+    \centering
+    \vspace*{2cm}
+
+    {\Huge\bfseries\color{primary} Report Title\par}
+    \vspace{0.5cm}
+    {\Large Subtitle or Description\par}
+
+    \vspace{1.5cm}
+
+    \rule{\textwidth}{1pt}
+
+    \vspace{1.5cm}
+
+    \begin{tabular}{ll}
+        \textbf{Date:} & January 1, 2026 \\[0.3cm]
+        \textbf{Author:} & Author Name \\[0.3cm]
+        \textbf{Status:} & \textcolor{success}{\textbf{Complete}} \\
+    \end{tabular}
+
+    \vfill
+
+    {\small Generated with Claude Code}
+\end{titlepage}
+
+% --- TABLE OF CONTENTS ---
+\tableofcontents
+\newpage
+
+% --- CONTENT SECTIONS ---
+\section{Executive Summary}
+
+Brief overview of the document content and key findings.
+
+\subsection{Key Metrics}
+
+\begin{center}
+\begin{tabular}{lrr}
+    \toprule
+    \textbf{Metric} & \textbf{Value} & \textbf{Change} \\
+    \midrule
+    Example Metric 1 & 100 & +10\% \\
+    Example Metric 2 & 200 & -5\% \\
+    \bottomrule
+\end{tabular}
+\end{center}
+
+\section{Details}
+
+Main content goes here.
+
+\subsection{Code Example}
+
+% NOTE: Use [] or [caption=...] only. Avoid language= for unsupported languages.
+\begin{lstlisting}[caption=Example Code]
+function example() {
+    return "Hello, World!";
+}
+\end{lstlisting}
+
+\subsection{Priority Table Example}
+
+\begin{table}[h!]
+\centering
+\begin{tabular}{@{}clp{7cm}@{}}
+    \toprule
+    \textbf{Priority} & \textbf{Item} & \textbf{Description} \\
+    \midrule
+    \textcolor{danger}{\textbf{P0}} & Critical Issue & Must be addressed immediately \\
+    \textcolor{warning}{\textbf{P1}} & High Priority & Should be addressed soon \\
+    \textcolor{info}{\textbf{P2}} & Medium Priority & Address when possible \\
+    \bottomrule
+\end{tabular}
+\caption{Priority Levels}
+\end{table}
+
+\section{Recommendations}
+
+\begin{enumerate}
+    \item First recommendation
+    \item Second recommendation
+    \item Third recommendation
+\end{enumerate}
+
+% --- FOOTER ---
+\vfill
+
+\begin{center}
+\rule{0.5\textwidth}{0.5pt}\\[0.5em]
+{\small\textit{End of document}}
+\end{center}
+
+\end{document}
